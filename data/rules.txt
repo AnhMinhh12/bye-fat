@@ -1,0 +1,23 @@
+B1 ^ G1 -> O0
+B2 ^ G2 -> O0
+B2 ^ G1 -> O1
+B3 ^ G1 -> O1
+B1 ^ G2 -> O1
+B2 ^ G2 -> O1
+B3 ^ G2 -> O1
+B0 ^ G1 -> F0
+B0 ^ G2 -> F0
+O1 ^ HIS ^ DEG -> F0
+O0 ^ DIS -> F1
+O1 ^ HIS -> F1
+O1 ^ CALO -> F1
+O1 ^ FAT -> F1
+O1 ^ DEG ^ FAT -> F1
+O1 ^ DEG ^ DIS -> F1
+O1 ^ HIS ^ CALO -> F2
+O1 ^ HIS ^ DIS -> F2
+O1 ^ HIS ^ FAT -> F2
+O1 ^ CALO ^ DIS -> F2
+O1 ^ CALO ^ FAT -> F2
+O1 ^ FAT ^ DIS -> F2
+O1 ^ DIS -> F2
